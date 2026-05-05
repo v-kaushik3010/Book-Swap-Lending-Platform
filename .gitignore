@@ -1,0 +1,41 @@
+# Backend
+bookswap-backend/target/
+bookswap-backend/.classpath
+bookswap-backend/.project
+bookswap-backend/.settings/
+bookswap-backend/.idea/
+bookswap-backend/*.iml
+bookswap-backend/.vscode/
+
+# Frontend
+bookswap-frontend/node_modules/
+bookswap-frontend/dist/
+bookswap-frontend/.vite/
+bookswap-frontend/.idea/
+bookswap-frontend/*.iml
+bookswap-frontend/.vscode/
+bookswap-frontend/.env.local
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+Thumbs.db
+.DS_Store
+.env.example
